@@ -1,0 +1,16 @@
+<div
+  class="border-strip {{ include.class }}"
+  aria-hidden="true"
+>
+  <div class="border-strip__inner">
+    {% assign seq = include.sequence | split: "," %}
+    {% for i in (1..40) %}
+    {% assign key = forloop.index0 | modulo: 4 %}
+    {% assign name = seq[key] %}
+    <img
+      src="{{ site.borders[name] }}"
+      alt=""
+    >
+    {% endfor %}
+  </div>
+</div>

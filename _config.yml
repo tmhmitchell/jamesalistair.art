@@ -16,6 +16,12 @@ exclude:
 s3: https://cdn.snorv.art
 shopify: https://shop.jamesalistair.art
 
+# xxx hack for now
+borders:
+  knot: /Website%20update%202026/Website%20update%202026/Border%20knot.jpg
+  grass: /Website%20update%202026/Website%20update%202026/Border%20Grass.jpg
+  nettle: /Website%20update%202026/Website%20update%202026/Border%20Nettle.jpg
+
 sass:
   sass_dir: _sass
   style: compressed

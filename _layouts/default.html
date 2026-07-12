@@ -4,11 +4,19 @@
 {% include head.html %}
 
 <body>
-  {% include banner.html %}
+  <div class="layout-grid">
+    {% include border.html sequence="knot,grass,knot,nettle" class="border-strip--left" %}
 
-  {{ content }}
+    <div class="page-content">
+      {% include banner.html %}
 
-  {% include footer.html %}
+      {{ content }}
+
+      {% include footer.html %}
+    </div>
+
+    {% include border.html sequence="nettle,knot,grass,knot" class="border-strip--right" %}
+  </div>
 </body>
 
 </html>

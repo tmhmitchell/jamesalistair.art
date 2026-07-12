@@ -2,6 +2,43 @@
 ---
 
 $link-hover-color: #77c571
+$border-width: 120px
+$border-breakpoint: 768px
+
+.layout-grid
+  display: grid
+  grid-template-columns: $border-width 1fr $border-width
+  min-height: 100vh
+
+.page-content
+  min-width: 0
+
+.border-strip
+  position: relative
+  overflow: hidden
+
+  &__inner
+    position: absolute
+    top: 0
+    left: 0
+    right: 0
+    bottom: 0
+    overflow: hidden
+    display: flex
+    flex-direction: column
+
+    img
+      display: block
+      width: 100%
+      height: auto
+
+// Borders collapse away on small screens
+@media (max-width: $border-breakpoint)
+  .layout-grid
+    grid-template-columns: 1fr
+
+  .border-strip
+    display: none
 
 body
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', sans-serif
