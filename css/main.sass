@@ -4,9 +4,22 @@
 $link-hover-color: #77c571
 $border-width: 120px
 $border-breakpoint: 768px
+
 $banner-max-width: 1200px
+
 // Desktop width of the tab row; below this the tabs scale down to fit
 $tabs-max-width: 512px
+
+// Full-bleed image gallery. Tracks the banner width so the column of images
+// lines up under the header; drop this below $banner-max-width to rein the
+// paintings in on wide desktops.
+$gallery-max-width: $banner-max-width
+
+// Caps each image's height so a tall painting doesn't overflow the viewport.
+// Ideally this would be 100vh minus the header, but that height isn't known
+// ahead of time, so this is a hand-tuned fraction of the viewport.
+$gallery-max-height: 78vh
+//$gallery-frame: #2b2b2b
 
 .layout-grid
   display: grid
@@ -106,3 +119,30 @@ div[class*="row"]
 
 .shopify-link
   color: var(--bs-body-color)
+
+// A single centred column of full-width images, sourced from a directory by
+// the gallery layout. Shared by the paintings/drawings pages.
+.gallery
+  max-width: $gallery-max-width
+  margin: 0 auto
+  padding: 2em
+  display: flex
+  flex-direction: column
+  gap: 2em
+
+  &__item
+    margin: 0
+
+  &__img
+    display: block
+    // Both dimensions are maxima rather than fixed values, so the browser
+    // scales by whichever constraint bites first and the aspect ratio survives.
+    // A definite width here would stretch portrait images against max-height.
+    width: auto
+    max-width: 100%
+    height: auto
+    max-height: $gallery-max-height
+    // Keeps the height-constrained image centred in the column.
+    margin: 0 auto
+    //border: 1px solid $gallery-frame
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25)
