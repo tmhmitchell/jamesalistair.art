@@ -53,31 +53,13 @@ a
   &:hover
     color: $link-hover-color
 
-.masthead
-  background-color: #702942
+.banner
+  display: block
   width: 100%
-  background-size: cover
-  background-origin: padding-box
-  position: relative
-
-  padding: 2em
-
-  color: #ffffff
-
-  .links
-    display: flex
-    margin-bottom: 1em
-
-    a
-      display: inline-block
-      color: inherit
-      margin-right: 2em
-
-    a:hover
-      color: $link-hover-color
-
-.masthead-title
-  letter-spacing: 0.25em
+  // Beyond this the banner stops growing and centres with blank space either side
+  max-width: 1200px
+  height: auto
+  margin: 0 auto
 
 div[class*="container"]
   padding: 2em
