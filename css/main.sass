@@ -4,6 +4,9 @@
 $link-hover-color: #77c571
 $border-width: 120px
 $border-breakpoint: 768px
+$banner-max-width: 1200px
+// Desktop width of the tab row; below this the tabs scale down to fit
+$tabs-max-width: 512px
 
 .layout-grid
   display: grid
@@ -53,13 +56,32 @@ a
   &:hover
     color: $link-hover-color
 
+// Wraps the banner and the tab row so they share one left edge. Beyond this
+// width the pair stops growing and centres with blank space either side.
+.banner-block
+  max-width: $banner-max-width
+  margin: 0 auto
+
 .banner
   display: block
   width: 100%
-  // Beyond this the banner stops growing and centres with blank space either side
-  max-width: 1200px
   height: auto
-  margin: 0 auto
+
+// Tab row sits flush under the banner, left edge tracking the banner's. Capped
+// at its natural width on desktop; on narrower viewports it shrinks to fit.
+.tabs
+  display: flex
+  width: 100%
+  max-width: $tabs-max-width
+
+  // Allows the images shrink below their intrinsic width on phones
+  a
+    min-width: 0
+
+  .tab
+    display: block
+    width: 100%
+    height: auto
 
 div[class*="container"]
   padding: 2em
