@@ -3,6 +3,7 @@
 
 $link-hover-color: #77c571
 $border-width: 120px
+$border-width-narrow: 40px
 $border-breakpoint: 768px
 
 $banner-max-width: 1200px
@@ -19,7 +20,6 @@ $gallery-max-width: $banner-max-width
 // Ideally this would be 100vh minus the header, but that height isn't known
 // ahead of time, so this is a hand-tuned fraction of the viewport.
 $gallery-max-height: 78vh
-//$gallery-frame: #2b2b2b
 
 .layout-grid
   display: grid
@@ -39,13 +39,19 @@ $gallery-max-height: 78vh
   &-right
     background-image: url("/imgs/site/border-right-transparent.png")
 
-// Borders collapse away on small screens
+// Borders slim down on small screens so they don't crush the paintings.
+// The tile scales with the column width via background-size, so the
+// pattern shrinks rather than getting cropped.
 @media (max-width: $border-breakpoint)
   .layout-grid
-    grid-template-columns: 1fr
+{% if site.hide_right_border_mobile %}
+    grid-template-columns: $border-width-narrow 1fr
 
-  .border-strip
+  .border-strip-right
     display: none
+{% else %}
+    grid-template-columns: $border-width-narrow 1fr $border-width-narrow
+{% endif %}
 
 body
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', sans-serif
@@ -124,6 +130,11 @@ div[class*="row"]
   display: flex
   flex-direction: column
   gap: 2em
+
+  // The narrow borders already inset the page; heavy padding on top of
+  // them squeezes the paintings too far.
+  @media (max-width: $border-breakpoint)
+    padding: 1em
 
   &__item
     margin: 0
