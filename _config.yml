@@ -16,11 +16,6 @@ exclude:
 s3: https://cdn.snorv.art
 shopify: https://shop.jamesalistair.art
 
-borders:
-  knot: /imgs/site/border-knot.jpg
-  grass: /imgs/site/border-grass.jpg
-  nettle: /imgs/site/border-nettle.jpg
-
 sass:
   sass_dir: _sass
   style: compressed

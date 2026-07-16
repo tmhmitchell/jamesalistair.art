@@ -5,7 +5,7 @@
 
 <body>
   <div class="layout-grid">
-    {% include border.html sequence="knot,grass,knot,nettle" class="border-strip--left" %}
+    <div class="border-strip border-strip-left" aria-hidden="true"></div>
 
     <div class="page-content">
       {% include banner.html %}
@@ -15,7 +15,7 @@
       {% include footer.html %}
     </div>
 
-    {% include border.html sequence="nettle,knot,grass,knot" class="border-strip--right" %}
+    <div class="border-strip border-strip-right" aria-hidden="true"></div>
   </div>
 </body>
 

@@ -30,23 +30,14 @@ $gallery-max-height: 78vh
   min-width: 0
 
 .border-strip
-  position: relative
-  overflow: hidden
+  background-repeat: repeat-y
+  background-size: 100% auto
 
-  &__inner
-    position: absolute
-    top: 0
-    left: 0
-    right: 0
-    bottom: 0
-    overflow: hidden
-    display: flex
-    flex-direction: column
+  &-left
+    background-image: url("/imgs/site/border-left-white.jpg")
 
-    img
-      display: block
-      width: 100%
-      height: auto
+  &-right
+    background-image: url("/imgs/site/border-right-white.jpg")
 
 // Borders collapse away on small screens
 @media (max-width: $border-breakpoint)
