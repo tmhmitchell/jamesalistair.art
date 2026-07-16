@@ -49,11 +49,15 @@ $gallery-max-height: 78vh
 
 body
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', sans-serif
+{% if site.paper_background %}
   background-color: #fdf8ef
   background-image: url("/imgs/site/background-tile.jpg")
   background-repeat: repeat
   background-size: 1024px 1024px
   background-attachment: fixed
+{% else %}
+  background-color: white
+{% endif %}
 
 a
   text-decoration: none

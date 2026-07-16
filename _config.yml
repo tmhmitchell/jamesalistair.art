@@ -13,6 +13,8 @@ exclude:
   - Dockerfile
   - docker-compose.yml
 
+paper_background: false
+
 s3: https://cdn.snorv.art
 shopify: https://shop.jamesalistair.art
 
