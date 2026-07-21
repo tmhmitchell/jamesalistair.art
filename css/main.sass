@@ -121,6 +121,24 @@ div[class*="row"]
 .shopify-link
   color: var(--bs-body-color)
 
+// Text pages (info, shop). Shares the gallery's column so the content lines
+// up with the images on the other tabs.
+.page
+  max-width: $gallery-max-width
+  margin: 0 auto
+  padding: 2em
+
+  @media (max-width: $border-breakpoint)
+    padding: 1em
+
+  &__img
+    display: block
+    width: auto
+    max-width: 100%
+    height: auto
+    max-height: $gallery-max-height
+    margin: 2em auto 0
+
 // A single centred column of full-width images, sourced from a directory by
 // the gallery layout. Shared by the paintings/drawings pages.
 .gallery

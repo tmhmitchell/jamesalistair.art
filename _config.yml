@@ -13,7 +13,7 @@ exclude:
   - Dockerfile
   - docker-compose.yml
 
-paper_background: false
+paper_background: true
 hide_right_border_mobile: false
 
 s3: https://cdn.snorv.art
