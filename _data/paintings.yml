@@ -1,0 +1,14 @@
+# Paintings gallery. Each entry is served from the CDN at
+# {{ s3 }}/<year>/paintings/<file>. Order here is the display order.
+- year: 2026
+  file: a-place-for-a-portal-2026.jpg
+- year: 2026
+  file: cube-interaction.jpg
+- year: 2026
+  file: open-mountain-portal.jpg
+- year: 2026
+  file: ornament-ufo.jpg
+- year: 2026
+  file: self-and-story.jpg
+- year: 2026
+  file: water-gateway.jpg

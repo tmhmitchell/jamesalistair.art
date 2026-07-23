@@ -9,15 +9,16 @@ exclude:
   - go.mod
   - go.lock
   - Rakefile
-  - _unused
   - Dockerfile
   - docker-compose.yml
+  - background-tile.jpg
+  - background.xcf
+  - imgs
 
 paper_background: true
 hide_right_border_mobile: false
 
-s3: https://cdn.snorv.art
-shopify: https://shop.jamesalistair.art
+s3: https://cdn.jamesnorvill.art
 
 sass:
   sass_dir: _sass

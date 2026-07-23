@@ -1,0 +1,14 @@
+# Drawings gallery. Each entry is served from the CDN at
+# {{ s3 }}/<year>/drawings/<file>. Order here is the display order.
+- year: 2026
+  file: boat-approach.jpg
+- year: 2026
+  file: cosmic-swimming.jpg
+- year: 2026
+  file: lighthouse.jpg
+- year: 2026
+  file: rain-fence.jpg
+- year: 2026
+  file: stairway.jpg
+- year: 2026
+  file: toil.jpg
