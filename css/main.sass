@@ -25,6 +25,9 @@ $gallery-max-height: 78vh
   display: grid
   grid-template-columns: $border-width 1fr $border-width
   min-height: 100vh
+  padding-top: 0.5em
+  padding-right: 0.5em
+  padding-left: 0.2em
 
 .page-content
   min-width: 0
@@ -35,6 +38,8 @@ $gallery-max-height: 78vh
 
   &-left
     background-image: url("/imgs/site/border-left-transparent.png")
+    // Sits 0.1em above the grid's 0.5em top padding for a 0.4em top gap
+    margin-top: -0.1em
 
   &-right
     background-image: url("/imgs/site/border-right-transparent.png")
@@ -60,7 +65,7 @@ body
   background-image: url("/imgs/site/background-tile.jpg")
   background-repeat: repeat
   background-size: 1024px 1024px
-  background-attachment: fixed
+  background-attachment: scroll
 {% else %}
   background-color: white
 {% endif %}
